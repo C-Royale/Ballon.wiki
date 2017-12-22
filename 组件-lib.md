@@ -82,4 +82,4 @@ dist
 ├── ballon.min.js
 └── ballon.min.js.gz
 ```
-
+这样 `import { Badge } from 'ballon'` 就可以找到对应的  `ballon/dist/badge.js` 组件了。
