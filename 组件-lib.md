@@ -32,12 +32,15 @@ Vue.component(Badge.name, Badge)
     {
       "libraryName": "ballon",
       "libDir": "dist",
-      "style": false // 暂不支持样式按需加载
+      "styleLibrary": {
+        "name": "styles",
+        "base": false
+      }
     }
   ]]]
 }
 ```
-未来会支持组件及组件样式的按需加载，如:
+组件及组件样式的按需加载，如:
 ```js
 import { DatePicker } from 'ballon'
 // 等同于
