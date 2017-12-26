@@ -9,7 +9,7 @@
 + [Webpack]()
     - [library](https://github.com/C-Royale/Ballon/wiki/Webpack-common-library)
     - [组件](https://github.com/C-Royale/Ballon/wiki/%E7%BB%84%E4%BB%B6-lib)
-+ [组件国际化]()
++ [组件国际化](https://github.com/C-Royale/Ballon/wiki/%E5%9B%BD%E9%99%85%E5%8C%96)
 + [文档]()
     - [路由的设计]()
     - [组件 Demo]()
